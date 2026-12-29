@@ -12,6 +12,8 @@
 
 [Try a task](#what-do-you-want-to-do) · [Find a shortcut](#use-the-keyboard) · [Install and update](#install-and-update) · [Privacy and AI](#privacy-and-ai) · [Get help](#help)
 
+**Try Quick Bar** · Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Space</kbd> while CheigaTool is running. Choose **Screenshot**, drag around part of the screen, draw an arrow and press <kbd>Ctrl</kbd> + <kbd>C</kbd>. Paste the result straight into a message or document.
+
 ## What do you want to do?
 
 Choose a task to see how it works. If you already have a file, right-click it in File Explorer and choose **Open with CheigaTool**. On Windows 11, check **Show more options**.
@@ -25,7 +27,9 @@ Choose a task to see how it works. If you already have a file, right-click it in
 2. Drag the two ends of the selection and preview what’s inside. For a 20-second video, set the start at 4 seconds and the end at 16 to keep the middle 12.
 3. Export the clip as a new file. Open **Export centre** to save the result or find the saved copy.
 
-You can also cut a section out of the middle, mute a clip, mix audio, add subtitles or turn a short scene into a GIF.
+**Editing a recording?** Import timed subtitles or send a transcript from AI tools. Select the spoken lines you want to cut, review the selection and choose **Play edit** to check the mix. Use a Cut transition for transcript edits. Word highlighting estimates timing within each line.
+
+The timeline supports clips, overlays, text and audio. Use keyframes for pan, zoom, opacity and saturation. **Smart reframe** follows movement when turning landscape video into a vertical clip. Check the crop when several things are moving.
 
 </details>
 
@@ -51,7 +55,9 @@ You can also cut a section out of the middle, mute a clip, mix audio, add subtit
 2. Add annotations or fill supported form fields. Use **Redact** for private details. A rectangle drawn over text can leave the underlying text intact.
 3. Export the finished PDF and reopen it to check each page. Keep the editable project private because it can still contain the original pages.
 
-For a scanned document, use **Searchable PDF** to recognise text and make it easier to find.
+For a phone photo, use **Scan a document to PDF** to set the corners, straighten the page and reduce shadows. **Detect PDF form fields** suggests lines, boxes and checkboxes on a page. Review their placement before saving a fillable copy.
+
+**Need to edit or compare a document?** Use **PDF to editable Word** to reconstruct text, tables and images. Check the layout and run OCR first for scanned text. **Compare two PDFs** highlights changes and can save an offline report. **Create a PDF/A archive copy** flattens the pages to images. Keep your editable original.
 
 </details>
 
@@ -61,6 +67,26 @@ For a scanned document, use **Searchable PDF** to recognise text and make it eas
 Open the photo, video or audio file. Pick the Discord or email preset, or enter the actual size limit shown by the service you’re using. The presets start at 10 MB and 20 MB respectively. Check the final size and quality before sending.
 
 **Sending a folder of photos?** Open **Batch**, choose the images and set a recipe for their dimensions, format and filenames. Save the recipe if you’ll need it again.
+
+In **Workflows**, combine up to 12 edits and save up to four output variants. Optionally select separate input and output folders for new images. Watching lasts for the session and stops in private mode. In **Export centre**, drag a saved local copy into another app.
+
+</details>
+
+<details>
+<summary><strong>Erase an object from a photo</strong></summary>
+
+1. Open **AI tools → AI object eraser** and choose your photo.
+2. For the one-time setup, use **Open model page**. If you have permission to use the [LaMa model](https://huggingface.co/g-ronimo/lama/blob/7be723c92809c3b52f1bc11c1c403081b5243656/lama_512_int8.onnx), download `lama_512_int8.onnx` (62.1 MB) and select it in **Choose model**. CheigaTool verifies the file and uses it locally.
+3. Brush over the object and its shadow. Compare the repair against the original before applying. Try a smaller selection if the background changes too much.
+
+For a small blemish, **Photo → Retouch → Heal** works without a model.
+
+</details>
+
+<details>
+<summary><strong>Record my screen with a webcam and cursor effects</strong></summary>
+
+Choose screen recording and select the content to share. Enable the webcam if you want a camera overlay, then adjust its size and position. For click zoom and cursor highlighting, share an entire display and select the matching monitor if asked. Check what’s visible before recording.
 
 </details>
 
@@ -88,6 +114,8 @@ Copy a supported public link and press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>V
 - **Instagram, TikTok and Facebook** offer different options for photos, posts and short videos.
 - **SoundCloud** links can offer audio when the track is available.
 
+You can also save available YouTube captions as SRT or VTT. You can opt in to remembering waiting links and a preferred folder. Waiting links require a manual start.
+
 The site, post type and original quality determine what you can save. Only download material you have permission to use.
 
 </details>
@@ -114,6 +142,7 @@ Projects can be up to 256 MiB. For audio and video, CheigaTool includes up to 12
 
 | Shortcut | Action |
 | --- | --- |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Space</kbd> | Open Quick Bar. Choose an action or press its number from 1 to 6. |
 | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>V</kbd> | Choose what to do with a copied image, file, link or text while CheigaTool is running. |
 | <kbd>Ctrl</kbd> + <kbd>K</kbd> | Find a tool by task. Star a favourite to keep it on Home. |
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>E</kbd> | See running exports and find saved files. |
@@ -125,6 +154,7 @@ Projects can be up to 256 MiB. For audio and video, CheigaTool includes up to 12
 
 - **First install** — Download the [Windows x64 installer](https://github.com/Benzoylmethyl/CheigaTool-Releases/releases/latest) under **Assets**. CheigaTool uses Microsoft Edge WebView2. The installer has no Windows publisher certificate, so you may see an unknown publisher warning. [Check your download](SECURITY.md#check-a-download) before running it.
 - **Updating** — Save your work and choose **Updates → Update and restart**. The installed app also checks on launch and verifies signed updates. You can keep your existing installation.
+- **Prefer the system tray?** Turn it on in Settings. Starting at Windows sign-in is a separate choice. Choose **Quit CheigaTool** from the tray menu to close the app completely.
 - **What changed?** Open **Updates** to check your installed version and browse the highlights offline. [Read the full release notes](https://github.com/Benzoylmethyl/CheigaTool-Releases/releases).
 
 <details>
@@ -148,7 +178,7 @@ Update checks contact GitHub. Optional AI model downloads use GitHub or Hugging 
 <details>
 <summary><strong>Do the AI tools cost extra?</strong></summary>
 
-No. The image tools each use a model of about 5 MB. Local subtitles and transcription share one 60 MB download. You can remove models from the app. Large upscales can take several minutes on a CPU. Speech recognition supports recordings up to two hours and requires the [Microsoft Visual C++ Redistributable for x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
+No. Upscaling and background removal use about 5 MB each. Object erasing uses a separate model that you provide. Local subtitles and transcription share one 60 MB download. You can remove models from the app. Large upscales can take several minutes on a CPU. Speech recognition supports recordings up to two hours and requires the [Microsoft Visual C++ Redistributable for x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
 
 YouTube transcripts need an internet connection and an available caption track. You can copy the text or save TXT, SRT or VTT without downloading the video.
 
