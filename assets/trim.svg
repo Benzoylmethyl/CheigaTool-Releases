@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 252" width="1120" height="252" role="img" aria-labelledby="label description">
+<title id="label">Trim a video</title><desc id="description">Start with a 20 second clip. Drag the handles to 4 and 16 seconds to keep the middle 12 seconds.</desc>
+<style>
+text{font-family:"Segoe UI",Arial,sans-serif;fill:#e8f0ff;font-weight:600;font-size:24px}
+.small{font-family:Consolas,monospace;font-size:18px;fill:#b6c4e0;letter-spacing:1px}
+.accent{fill:#32d6ff}
+@media (prefers-reduced-motion:no-preference){
+.start{animation:in 6s ease-in-out infinite}.end{animation:out 6s ease-in-out infinite}
+.selection{transform-origin:560px 130px;animation:select 6s ease-in-out infinite}
+.playhead{animation:play 6s linear infinite}
+@keyframes in{0%,8%,100%{transform:translateX(-194px)}31%,91%{transform:translateX(0)}}
+@keyframes out{0%,8%,100%{transform:translateX(194px)}31%,91%{transform:translateX(0)}}
+@keyframes select{0%,8%,100%{transform:scaleX(1.647)}31%,91%{transform:scaleX(1)}}
+@keyframes play{0%,32%{transform:translateX(266px);opacity:0}35%{opacity:1}83%{transform:translateX(854px);opacity:1}88%,100%{transform:translateX(854px);opacity:0}}}
+</style>
+<defs>
+<linearGradient id="ground" x2="1" y2="0.25"><stop stop-color="#0b0e17"/><stop offset="1" stop-color="#12192b"/></linearGradient>
+<linearGradient id="dusk" x1="0" x2="0" y2="1"><stop stop-color="#262865"/><stop offset=".46" stop-color="#9561ea"/><stop offset=".7" stop-color="#ff91a0"/><stop offset="1" stop-color="#ffc06d"/></linearGradient>
+<linearGradient id="cyan"><stop stop-color="#56ecff"/><stop offset="1" stop-color="#8298ff"/></linearGradient>
+<pattern width="32" height="32" id="dots" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="1" fill="#849ed4" opacity=".23"/></pattern>
+</defs>
+<path fill="url(#ground)" d="M0 0h1120v252H0z"/><path fill="url(#dots)" d="M0 0h1120v252H0z"/>
+<path d="M34 24v25m12-20v15m12-24v32m12-20v9" stroke="#32d6ff" stroke-width="5"/>
+<text x="91" y="45">Trim a video</text><text class="accent" x="1060" y="45" text-anchor="end">Keep the middle 12 seconds</text>
+<g transform="translate(60,76)">
+<path d="M0 0h99v68H0Z" fill="url(#dusk)"/>
+<circle cx="21" cy="23" r="13" fill="#fff8c6"/>
+<path d="M0 42l23 -12 20 11 11 -6 21 9 24 -18v42H0Z" fill="#533e95"/>
+<path d="M0 29l28 16 17 8 32 -9 22 -9v33H0Z" fill="#191e48"/>
+<path d="M0 53h99v15H0Z" fill="#384894"/><path d="M14 55h18m-15 3h11m-13 4h14m-10 3h6" stroke="#ffb0bc"/>
+<path d="M0 46l21 6 14 10 54 -6 10 -6v18H0Z" fill="#0b1329"/>
+</g>
+<g transform="translate(160,76)">
+<path d="M0 0h99v68H0Z" fill="url(#dusk)"/>
+<circle cx="27" cy="24.6" r="13" fill="#fff8c6"/>
+<path d="M0 42l23 -12 20 11 11 -6 21 9 24 -18v42H0Z" fill="#533e95"/>
+<path d="M0 29l28 16 17 8 32 -9 22 -9v33H0Z" fill="#191e48"/>
+<path d="M0 53h99v15H0Z" fill="#384894"/><path d="M20 55h18m-15 3h11m-13 4h14m-10 3h6" stroke="#ffb0bc"/>
+<path d="M0 46l21 6 14 10 54 -6 10 -6v18H0Z" fill="#0b1329"/>
+</g>
+<g transform="translate(260,76)">
+<path d="M0 0h99v68H0Z" fill="url(#dusk)"/>
+<circle cx="33" cy="26.2" r="13" fill="#fff8c6"/>
+<path d="M0 42l23 -12 20 11 11 -6 21 9 24 -18v42H0Z" fill="#533e95"/>
+<path d="M0 29l28 16 17 8 32 -9 22 -9v33H0Z" fill="#191e48"/>
+<path d="M0 53h99v15H0Z" fill="#384894"/><path d="M26 55h18m-15 3h11m-13 4h14m-10 3h6" stroke="#ffb0bc"/>
+<path d="M0 46l21 6 14 10 54 -6 10 -6v18H0Z" fill="#0b1329"/>
+</g>
+<g transform="translate(360,76)">
+<path d="M0 0h99v68H0Z" fill="url(#dusk)"/>
+<circle cx="39" cy="27.8" r="13" fill="#fff8c6"/>
+<path d="M0 42l23 -12 20 11 11 -6 21 9 24 -18v42H0Z" fill="#533e95"/>
+<path d="M0 29l28 16 17 8 32 -9 22 -9v33H0Z" fill="#191e48"/>
+<path d="M0 53h99v15H0Z" fill="#384894"/><path d="M32 55h18m-15 3h11m-13 4h14m-10 3h6" stroke="#ffb0bc"/>
+<path d="M0 46l21 6 14 10 54 -6 10 -6v18H0Z" fill="#0b1329"/>
+</g>
+<g transform="translate(460,76)">
+<path d="M0 0h99v68H0Z" fill="url(#dusk)"/>
+<circle cx="45" cy="29.4" r="13" fill="#fff8c6"/>
+<path d="M0 42l23 -12 20 11 11 -6 21 9 24 -18v42H0Z" fill="#533e95"/>
+<path d="M0 29l28 16 17 8 32 -9 22 -9v33H0Z" fill="#191e48"/>
+<path d="M0 53h99v15H0Z" fill="#384894"/><path d="M38 55h18m-15 3h11m-13 4h14m-10 3h6" stroke="#ffb0bc"/>
+<path d="M0 46l21 6 14 10 54 -6 10 -6v18H0Z" fill="#0b1329"/>
+</g>
+<g transform="translate(560,76)">
+<path d="M0 0h99v68H0Z" fill="url(#dusk)"/>
+<circle cx="51" cy="31" r="13" fill="#fff8c6"/>
+<path d="M0 42l23 -12 20 11 11 -6 21 9 24 -18v42H0Z" fill="#533e95"/>
+<path d="M0 29l28 16 17 8 32 -9 22 -9v33H0Z" fill="#191e48"/>
+<path d="M0 53h99v15H0Z" fill="#384894"/><path d="M44 55h18m-15 3h11m-13 4h14m-10 3h6" stroke="#ffb0bc"/>
+<path d="M0 46l21 6 14 10 54 -6 10 -6v18H0Z" fill="#0b1329"/>
+</g>
+<g transform="translate(660,76)">
+<path d="M0 0h99v68H0Z" fill="url(#dusk)"/>
+<circle cx="57" cy="32.6" r="13" fill="#fff8c6"/>
+<path d="M0 42l23 -12 20 11 11 -6 21 9 24 -18v42H0Z" fill="#533e95"/>
+<path d="M0 29l28 16 17 8 32 -9 22 -9v33H0Z" fill="#191e48"/>
+<path d="M0 53h99v15H0Z" fill="#384894"/><path d="M50 55h18m-15 3h11m-13 4h14m-10 3h6" stroke="#ffb0bc"/>
+<path d="M0 46l21 6 14 10 54 -6 10 -6v18H0Z" fill="#0b1329"/>
+</g>
+<g transform="translate(760,76)">
+<path d="M0 0h99v68H0Z" fill="url(#dusk)"/>
+<circle cx="63" cy="34.2" r="13" fill="#fff8c6"/>
+<path d="M0 42l23 -12 20 11 11 -6 21 9 24 -18v42H0Z" fill="#533e95"/>
+<path d="M0 29l28 16 17 8 32 -9 22 -9v33H0Z" fill="#191e48"/>
+<path d="M0 53h99v15H0Z" fill="#384894"/><path d="M56 55h18m-15 3h11m-13 4h14m-10 3h6" stroke="#ffb0bc"/>
+<path d="M0 46l21 6 14 10 54 -6 10 -6v18H0Z" fill="#0b1329"/>
+</g>
+<g transform="translate(860,76)">
+<path d="M0 0h99v68H0Z" fill="url(#dusk)"/>
+<circle cx="69" cy="35.8" r="13" fill="#fff8c6"/>
+<path d="M0 42l23 -12 20 11 11 -6 21 9 24 -18v42H0Z" fill="#533e95"/>
+<path d="M0 29l28 16 17 8 32 -9 22 -9v33H0Z" fill="#191e48"/>
+<path d="M0 53h99v15H0Z" fill="#384894"/><path d="M62 55h18m-15 3h11m-13 4h14m-10 3h6" stroke="#ffb0bc"/>
+<path d="M0 46l21 6 14 10 54 -6 10 -6v18H0Z" fill="#0b1329"/>
+</g>
+<g transform="translate(960,76)">
+<path d="M0 0h99v68H0Z" fill="url(#dusk)"/>
+<circle cx="75" cy="37.4" r="13" fill="#fff8c6"/>
+<path d="M0 42l23 -12 20 11 11 -6 21 9 24 -18v42H0Z" fill="#533e95"/>
+<path d="M0 29l28 16 17 8 32 -9 22 -9v33H0Z" fill="#191e48"/>
+<path d="M0 53h99v15H0Z" fill="#384894"/><path d="M68 55h18m-15 3h11m-13 4h14m-10 3h6" stroke="#ffb0bc"/>
+<path d="M0 46l21 6 14 10 54 -6 10 -6v18H0Z" fill="#0b1329"/>
+</g>
+<path d="M60 146h1000v40H60Z" fill="#123950"/>
+<path d="M62 164v4M67 154v24M72 151v30M77 158v16M82 161v10M87 157v18M92 160v12M97 162v8M102 158v16M107 159v14M112 161v10M117 160v12M122 156v20M127 155v22M132 159v14M137 161v10M142 157v18M147 161v10M152 156v20M157 148v36M162 149v34M167 159v14M172 159v14M177 156v20M182 161v10M187 159v14M192 156v20M197 158v16M202 162v8M207 163v6M212 162v8M217 162v8M222 163v6M227 157v18M232 155v22M237 160v12M242 159v14M247 154v24M252 158v16M257 159v14M262 150v32M267 149v34M272 157v18M277 162v8M282 159v14M287 163v6M292 159v14M297 157v18M302 158v16M307 160v12M312 159v14M317 156v20M322 156v20M327 161v10M332 159v14M337 156v20M342 162v8M347 156v20M352 149v34M357 152v28M362 163v6M367 155v22M372 154v24M377 159v14M382 161v10M387 159v14M392 161v10M397 163v6M402 162v8M407 163v6M412 163v6M417 159v14M422 154v24M427 153v26M432 159v14M437 160v12M442 156v20M447 161v10M452 156v20M457 148v36M462 149v34M467 158v16M472 161v10M477 159v14M482 163v6M487 159v14M492 158v16M497 160v12M502 162v8M507 160v12M512 158v16M517 159v14M522 163v6M527 156v20M532 154v24M537 160v12M542 157v18M547 152v28M552 157v18M557 160v12M562 151v30M567 151v30M572 158v16M577 163v6M582 161v10M587 164v4M592 160v12M597 160v12M602 161v10M607 161v10M612 157v18M617 153v26M622 153v26M627 161v10M632 159v14M637 156v20M642 162v8M647 155v22M652 149v34M657 152v28M662 162v8M667 158v16M672 156v20M677 162v8M682 161v10M687 160v12M692 163v6M697 163v6M702 163v6M707 161v10M712 162v8M717 159v14M722 153v26M727 152v28M732 160v12M737 158v16M742 155v22M747 160v12M752 157v18M757 149v34M762 150v32M767 158v16M772 162v8M777 161v10M782 163v6M787 160v12M792 160v12M797 162v8M802 162v8M807 158v16M812 154v24M817 156v20M822 164v4M827 156v20M832 154v24M837 161v10M842 156v20M847 151v30M852 156v20M857 162v8M862 154v24M867 154v24M872 160v12M877 163v6M882 163v6M887 162v8M892 161v10M897 163v6M902 163v6M907 163v6M912 156v20M917 151v30M922 152v28M927 160v12M932 158v16M937 155v22M942 162v8M947 155v22M952 149v34M957 152v28M962 161v10M967 160v12M972 160v12M977 164v4M982 161v10M987 162v8M992 164v4M997 164v4M1002 160v12M1007 157v18M1012 160v12M1017 160v12M1022 152v28M1027 152v28M1032 160v12M1037 157v18M1042 154v24M1047 160v12M1052 157v18M1057 151v30" stroke="url(#cyan)" stroke-width="3"/>
+<g class="start"><path fill="#050912" opacity=".75" d="M60 72h200v118H60Z"/><path d="M250 73h10v116h-10" stroke="#21d5ff" stroke-width="6" fill="#21d5ff"/><path d="M253 118v26" stroke="#061326" stroke-width="3"/></g>
+<g class="end"><path fill="#050912" opacity=".75" d="M860 72h200v118H860Z"/><path d="M870 73h-10v116h10" stroke="#21d5ff" stroke-width="6" fill="#21d5ff"/><path d="M867 118v26" stroke="#061326" stroke-width="3"/></g>
+<path class="selection" d="M260 73h600M260 189h600" fill="none" stroke="#21d5ff" stroke-width="4"/>
+<g class="playhead" transform="translate(559)"><path d="M0 70v122" stroke="white" stroke-width="3"/><path d="M-8 62H8v10l-8 8-8-8Z" fill="#fff"/></g>
+<text x="60" y="226" class="small" text-anchor="middle">00:00</text><text x="260" y="226" class="small accent" text-anchor="middle">00:04</text><text x="460" y="226" class="small" text-anchor="middle">00:08</text><text x="660" y="226" class="small" text-anchor="middle">00:12</text><text x="860" y="226" class="small accent" text-anchor="middle">00:16</text><text x="1060" y="226" class="small" text-anchor="middle">00:20</text>
+</svg>

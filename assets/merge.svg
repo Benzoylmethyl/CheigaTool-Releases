@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 252" width="1120" height="252" role="img" aria-labelledby="label description">
+<title id="label">Merge PDF files</title><desc id="description">A two-page report and a signed page become one three-page PDF.</desc>
+<style>
+text{font-family:"Segoe UI",Arial,sans-serif;fill:#e8f0ff;font-weight:600;font-size:24px}
+.small{font-family:Consolas,monospace;font-size:18px;fill:#b6c4e0;letter-spacing:1px}
+.accent{fill:#c6a8ff}
+@media (prefers-reduced-motion:no-preference){.stack .p1{animation:left 5s ease-in-out infinite}.stack .p3{animation:right 5s ease-in-out infinite}
+@keyframes left{0%,10%,100%{transform:translateX(103px);opacity:.55}40%,88%{transform:translateX(0);opacity:1}}
+@keyframes right{0%,10%,100%{transform:translateX(-103px)}40%,88%{transform:translateX(0)}}}
+</style>
+<defs>
+<linearGradient id="ground" x2="1" y2="0.25"><stop stop-color="#0b0e17"/><stop offset="1" stop-color="#12192b"/></linearGradient>
+<linearGradient id="dusk" x1="0" x2="0" y2="1"><stop stop-color="#262865"/><stop offset=".46" stop-color="#9561ea"/><stop offset=".7" stop-color="#ff91a0"/><stop offset="1" stop-color="#ffc06d"/></linearGradient>
+<linearGradient id="cyan"><stop stop-color="#56ecff"/><stop offset="1" stop-color="#8298ff"/></linearGradient>
+<pattern width="32" height="32" id="dots" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="1" fill="#849ed4" opacity=".23"/></pattern>
+</defs>
+<path fill="url(#ground)" d="M0 0h1120v252H0z"/><path fill="url(#dots)" d="M0 0h1120v252H0z"/>
+<g transform="translate(61,30)"><g class="p1"><path fill="#131e32" stroke="#53dafc" stroke-width="2" d="M0 0h84l24 24v128H0Z"/>
+<path d="M84 1v23h23" fill="#53dafc"/>
+<path d="M14 28h55v6H14Z" fill="#72d9fb"/><path d="M14 84l22-30 12 12 16-20 30 38Z" fill="url(#cyan)"/>
+<path d="M14 101h80m-80 11h67m-67 11h53" stroke="#849ab6" stroke-width="4"/><text x="98" y="143" text-anchor="end" class="small">1</text></g></g><g transform="translate(183,30)"><g class="p2"><path fill="#131e32" stroke="#53dafc" stroke-width="2" d="M0 0h84l24 24v128H0Z"/>
+<path d="M84 1v23h23" fill="#53dafc"/>
+<path d="M14 84v-24h12v24Zm22 0V39h12v45Zm22 0V28h12v56Zm22 0V49h12v35Z" fill="url(#cyan)"/>
+<path d="M14 101h80m-80 11h67m-67 11h53" stroke="#849ab6" stroke-width="4"/><text x="98" y="143" text-anchor="end" class="small">2</text></g></g>
+<path d="M331 104h38m-19-19v38" stroke="#c6a8ff" stroke-width="4"/><g transform="translate(418,30)"><g class="p3"><path fill="#131e32" stroke="#bda2ff" stroke-width="2" d="M0 0h84l24 24v128H0Z"/>
+<path d="M84 1v23h23" fill="#bda2ff"/>
+<circle cx="52" cy="57" r="23" stroke="#a98bf9" fill="none" stroke-width="6"/><path d="M40 57l8 8 17-17" stroke="#e9e0ff" stroke-width="4" fill="none"/>
+<path d="M14 101h80m-80 11h67m-67 11h53" stroke="#849ab6" stroke-width="4"/><text x="98" y="143" text-anchor="end" class="small">3</text></g></g><path d="M580 107h45l-14-14m14 14-14 14" stroke="url(#cyan)" stroke-width="4" fill="none"/>
+<g class="stack"><g transform="translate(693,30)"><g class="p1"><path fill="#131e32" stroke="#53dafc" stroke-width="2" d="M0 0h84l24 24v128H0Z"/>
+<path d="M84 1v23h23" fill="#53dafc"/>
+<path d="M14 28h55v6H14Z" fill="#72d9fb"/><path d="M14 84l22-30 12 12 16-20 30 38Z" fill="url(#cyan)"/>
+<path d="M14 101h80m-80 11h67m-67 11h53" stroke="#849ab6" stroke-width="4"/><text x="98" y="143" text-anchor="end" class="small">1</text></g></g><g transform="translate(816,30)"><g class="p2"><path fill="#131e32" stroke="#53dafc" stroke-width="2" d="M0 0h84l24 24v128H0Z"/>
+<path d="M84 1v23h23" fill="#53dafc"/>
+<path d="M14 84v-24h12v24Zm22 0V39h12v45Zm22 0V28h12v56Zm22 0V49h12v35Z" fill="url(#cyan)"/>
+<path d="M14 101h80m-80 11h67m-67 11h53" stroke="#849ab6" stroke-width="4"/><text x="98" y="143" text-anchor="end" class="small">2</text></g></g><g transform="translate(939,30)"><g class="p3"><path fill="#131e32" stroke="#bda2ff" stroke-width="2" d="M0 0h84l24 24v128H0Z"/>
+<path d="M84 1v23h23" fill="#bda2ff"/>
+<circle cx="52" cy="57" r="23" stroke="#a98bf9" fill="none" stroke-width="6"/><path d="M40 57l8 8 17-17" stroke="#e9e0ff" stroke-width="4" fill="none"/>
+<path d="M14 101h80m-80 11h67m-67 11h53" stroke="#849ab6" stroke-width="4"/><text x="98" y="143" text-anchor="end" class="small">3</text></g></g></g>
+<g text-anchor="middle"><text x="176" y="225">Report.pdf</text><text x="472" y="225">Signature.pdf</text><text class="accent" x="870" y="225">One PDF · 3 pages</text></g>
+</svg>
