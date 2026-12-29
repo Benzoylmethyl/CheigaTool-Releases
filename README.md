@@ -14,6 +14,7 @@ Drop a file on **Home** or press <kbd>Ctrl</kbd> + <kbd>K</kbd> and type what yo
 
 | Workspace | What you can do |
 | :--- | :--- |
+| **AI tools** | Upscale a photo 2× or 4×, remove its background, generate subtitles, transcribe a recording or save a YouTube transcript. |
 | **Photo** | Crop to a ratio, replace a colour, edit layers or export a transparent PNG. |
 | **Video & Audio** | Drag the trim handles, cut out a section, mix sound or add captions. |
 | **GIF** | Change frame timing, adjust a loop or save one frame as a picture. |
@@ -30,7 +31,16 @@ Drop a file on **Home** or press <kbd>Ctrl</kbd> + <kbd>K</kbd> and type what yo
 <details>
 <summary><strong>What stays on my PC?</strong></summary>
 
-Editing, text recognition and file conversion run locally. Update checks contact GitHub. Downloads and web requests contact the service you choose. Only save content you have permission to use.
+Editing, text recognition and file conversion run locally. The optional AI models download from GitHub or Hugging Face. After that, local image and speech tools work offline. Update checks contact GitHub. Downloads, YouTube transcripts and web requests contact the service you choose. Only save content you have permission to use.
+
+</details>
+
+<details>
+<summary><strong>Do the AI tools cost extra?</strong></summary>
+
+No. The image tools each use a model of about 5 MB. Local subtitles and transcription share one 60 MB download. You can remove models from the app. Large upscales can take several minutes on a CPU. Speech recognition supports recordings up to two hours and requires the [Microsoft Visual C++ Redistributable for x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
+
+YouTube transcripts need an internet connection and an available caption track. You can copy the text or save TXT, SRT or VTT without downloading the video.
 
 </details>
 
